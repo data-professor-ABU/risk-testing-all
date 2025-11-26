@@ -1,0 +1,321 @@
+[
+    {
+        "question": "Bankimiz Strategiyasiga ko'ra strategik maqsadlarimiz nimalardan iborat? ",
+        "information": "",
+        "options": [
+            "1. Kichik biznesga kompleks xizmatlar ko'rsatish bo'yicha tanlovda birinchi bank bo'lish\n2. Biznes rentabelligini va aksiyadorlik kapitalni oshirish\n3. Innovasion IT-echimlar va yuqori operasion samaradorlikni ta'minlash\n4. Kuchli korporativ madaniyat va aniq natijaga intiluvchi jamoa shakllantirish",
+            "1. Kichik biznesga kompleks xizmatlar ko'rsatish bo'yicha tanlovda birinchi bank bo'lish\n2. Mijozlarni uzluksiz qo'llab-quvvatlovchi tayanch bank bo'lish\n3. Innovasion IT-echimlar va yuqori operasion samaradorlikni ta'minlash\n4. Kuchli korporativ madaniyat va aniq natijaga intiluvchi jamoa shakllantirish",
+            "1. Kichik biznesga kompleks xizmatlar ko'rsatish bo'yicha tanlovda birinchi bank bo'lish\n2. Biznes rentabelligini va aksiyadorlik kapitalni oshirish\n3. Innovasion IT-echimlar va yuqori operasion samaradorlikni ta'minlash",
+            "1. Kichik biznesga kompleks xizmatlar ko'rsatish bo'yicha tanlovda birinchi bank bo'lish\n2. Kuchli korporativ madaniyat va aniq natijaga intiluvchi jamoa shakllantirish"
+        ],
+        "answer": "1. Kichik biznesga kompleks xizmatlar ko'rsatish bo'yicha tanlovda birinchi bank bo'lish\n2. Biznes rentabelligini va aksiyadorlik kapitalni oshirish\n3. Innovasion IT-echimlar va yuqori operasion samaradorlikni ta'minlash\n4. Kuchli korporativ madaniyat va aniq natijaga intiluvchi jamoa shakllantirish"
+    },
+    {
+        "question": "Bankimiz Strategiyasiga ko'ra mahsulotlarimiz qanday 3 ta xususiyatga ega bo'lishi kerak? ",
+        "information": "",
+        "options": [
+            "Sodda\nOmmabop\nTezkor",
+            "Sodda\nOmmabop\nArzon",
+            "Foydali\nOmmabop\nTezkor",
+            "Sodda\nManfaatli\nTezkor"
+        ],
+        "answer": "Sodda\nOmmabop\nTezkor"
+    },
+    {
+        "question": "Strategiyaga oid 3 ta asosiy savol?",
+        "information": "",
+        "options": [
+            "1. Nega?\n2. Qaerda?\n3. Qanday?",
+            "1. Qachon?\n2. Qaerda?\n3. Qanday?",
+            "1. Qachon?\n2. Qaerda?\n3. Qancha?",
+            "1. Qachon?\n2. Kim?\n3. Qanday?"
+        ],
+        "answer": "1. Nega?\n2. Qaerda?\n3. Qanday?"
+    },
+    {
+        "question": "Strategiya ishlab chiqishda qanday omillar inobatga olinishi kerak?",
+        "information": "",
+        "options": [
+            "Mavjud moliyaviy resurslar, inson resurslar, tajriba va imkoniyatlar",
+            "Ichki va tashqi omillar",
+            "Markaziy bank talablari",
+            "Tashqi omillar - makroiqtisodiy holat, texnologik innovasiyalar, bozordagi trendlar"
+        ],
+        "answer": "Ichki va tashqi omillar"
+    },
+    {
+        "question": "SWOT-analiz nima degani? ",
+        "information": "",
+        "options": [
+            "Bankning asosiy ko'rsatkichlari prognozi",
+            "Bankning kuchli va zaif tomonlarining hamda mavjud imkoniyatlar va tahdidlarning tahlili",
+            "Bankning kuchli va zaif tomonlarining tahlili",
+            "Bankning asosiy ko'rsatkichlari tahlili"
+        ],
+        "answer": "Bankning kuchli va zaif tomonlarining hamda mavjud imkoniyatlar va tahdidlarning tahlili"
+    },
+    {
+        "question": "Strategiya ishlab chiqishda Bankimizning qanday kuchli tomonlari inobatga olingan?",
+        "information": "",
+        "options": [
+            "Keng filiallar tarmog'i, aholining davlat banklariga ishonchi, yuqori moliyaviy ko'rsatkichlar",
+            "Keng mijozlar bazasi, keng filiallar tarmog'i, aholining davlat banklariga ishonchi, davlat banki sifatida mijozlarga taqdim etiladigan keng imtiyozlar",
+            "Aholining davlat banklariga ishonchi, kichik biznesga taqdim etiladigan keng imtiyozlar",
+            "Keng mijozlar bazasi, davlat banki sifatida mijozlarga taqdim etiladigan keng imtiyozlar"
+        ],
+        "answer": "Keng mijozlar bazasi, keng filiallar tarmog'i, aholining davlat banklariga ishonchi, davlat banki sifatida mijozlarga taqdim etiladigan keng imtiyozlar"
+    },
+    {
+        "question": "\"Raqamli transformasiya\" nimani anglatadi?",
+        "information": "",
+        "options": [
+            "Kreditlarni raqamlashtirish, kanallarni raqamlashtirish, mijozlarni raqamlashtirish, bek-ofis va biznes-jarayonlarni raqamlashtirish",
+            "Mahsulotlarni raqamlashtirish, kanallarni raqamlashtirish, asosiy vositalarni raqamlashtirish, bek-ofis va biznes-jarayonlarni raqamlashtirish",
+            "Mahsulotlarni raqamlashtirish, kanallarni raqamlashtirish, mijozlarni raqamlashtirish, bek-ofis va biznes-jarayonlarni raqamlashtirish",
+            "Mahsulotlarni raqamlashtirish, kanallarni raqamlashtirish, mijozlarni raqamlashtirish, filiallarni raqamlashtirish"
+        ],
+        "answer": "Mahsulotlarni raqamlashtirish, kanallarni raqamlashtirish, mijozlarni raqamlashtirish, bek-ofis va biznes-jarayonlarni raqamlashtirish"
+    },
+    {
+        "question": "Raqamli transformasiya nima beradi?",
+        "information": "",
+        "options": [
+            "Samaradorlik oshadi, xarajatlar kamayadi,filiallar soni ko'payadi",
+            "Samaradorlik oshadi, xodimlar soni kamayadi, xizmat ko'rsatish sifati va sotuv hajmlari oshadi",
+            "Samaradorlik oshadi, xarajatlar kamayadi, xizmat ko'rsatish sifati va sotuv hajmlari oshadi",
+            "Kreditlar soni oshadi, xarajatlar kamayadi, xizmat ko'rsatish sifati va sotuv hajmlari oshadi"
+        ],
+        "answer": "Samaradorlik oshadi, xarajatlar kamayadi, xizmat ko'rsatish sifati va sotuv hajmlari oshadi"
+    },
+    {
+        "question": "Bankimiz Strategiyasiga ko'ra 2026 yilga qadar qanday kreditlar ulushini qisqartirish nazarda tutilgan?",
+        "information": "",
+        "options": [
+            "Ipoteka kreditlari ulushini",
+            "Chakana biznesga oid kreditlar ulushini",
+            "Davlat dasturiga oid kreditlar ulushini",
+            "Qurilishga ajratiladigan kreditlar ulushini"
+        ],
+        "answer": "Davlat dasturiga oid kreditlar ulushini"
+    },
+    {
+        "question": "Bankimizning amaldagi Strategiyasi qaysi yillarga mo'ljallangan?",
+        "information": "",
+        "options": [
+            "2025-2035 yillarga",
+            "2025-2050 yillarga",
+            "2024-2026 yillarga",
+            "2025-2030 yillarga"
+        ],
+        "answer": "2024-2026 yillarga"
+    },
+    {
+        "question": "Bankda yaratilayotgan Business HUB doirasidagi xizmatlar ekotizimida nimalar nazarda tutilgan?",
+        "information": "",
+        "options": [
+            "- tranzaksiyalarni va mijozlar so'rovini zudlik bilan yoki real vaqt rejimida qayta ishlash;\n- optimallashgan va avtomatlashtirilgan biznes-jarayonlar;\n- samarali risk-menejment;\n- mukammal moliyaviy texnologiyalar va IT-infrastruktura (ML-scoring, soft-collection, CRM va h. k.);\n- ma'lumotlar ombori va ularni tahlil qiluvchi mukammal vositalar.",
+            "Aktivlarni boshqarish samaradorligini va kredit portfeli sifatini oshirish, davlat qimmatli qog'ozlariga investisiya qilish, risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilish",
+            "Moliyaviy ko'rsatkichlar (ROI, NPV), belgilangan muddatlar va byudjetga muvofiqligi, natijalar sifati, mijozlar va jamoaning qoniqishi, shuningdek, strategik maqsadlarga erishish va biznes asoslanishi",
+            "Konsalting, buxgalteriya hisobi, soliq va huquqiy masalalar bo'yicha maslahatlar, biznesni on-layn ro'yxatdan o'tkazish, biznes-maktabi, paketli takliflar, mijozlarni media vositasida qo'llab-quvvatlash, ish yuritishda foydalaniladigan hujjatlar konstruktorlari va shablonlari."
+        ],
+        "answer": "Konsalting, buxgalteriya hisobi, soliq va huquqiy masalalar bo'yicha maslahatlar, biznesni on-layn ro'yxatdan o'tkazish, biznes-maktabi, paketli takliflar, mijozlarni media vositasida qo'llab-quvvatlash, ish yuritishda foydalaniladigan hujjatlar konstruktorlari va shablonlari."
+    },
+    {
+        "question": "Bitta mijozga to'g'ri keladigan mahsulotlar sonini oshirishga nimalar ta'sir qiladi? ",
+        "information": "",
+        "options": [
+            "Mahsulotlarni, mijozlarni (raqamli onbording), aloqa va sotuv kanallarini, ma'lumotlarni (hisobotlarni), bek-ofisni va h.k.",
+            "Tushumi (aylanmasi), xodimlar soni, kreditlanganligining o'rtacha darajasi, moliya bozoridagi xulq-atvori (iste'mol qilish xususiyatlari) va b.",
+            "Хizmatlar tezligi oshadi, mijozlar ishonchi, sodiqligi va tajribasi ortadi, turli kanallar orqali xizmat ko'rsatish uzluksizligi ta'minlanadi, CSI (Customer Satisfaction Index) va CLV (customer lifetime value) kabi ko'rsatkichlar ortadi, sotuv hajmlari oshadi.",
+            "Mahsulotlar jozibadorligi, tahliliy CRM, kross-sotuvlar, mijozga individual yondashuv va h.k."
+        ],
+        "answer": "Mahsulotlar jozibadorligi, tahliliy CRM, kross-sotuvlar, mijozga individual yondashuv va h.k."
+    },
+    {
+        "question": "Mijozlarni segmentlarga (subsegmentlarga) ajratishdan maqsad nima?",
+        "information": "",
+        "options": [
+            "Хizmatlar tezligini oshirish, mijozlar ishonchi, sodiqligi va tajribasi orttirish, turli kanallar orqali xizmat ko'rsatish uzluksizligi ta'minlanash, CSI (Customer Satisfaction Index) va CLV (customer lifetime value) kabi ko'rsatkichlarni oshirish",
+            "Mijozlarga kredit ajratishda anderrayting tizimini qo'llash, skoring tizimini takomillashtirish",
+            "Har bir segmentdagi mijozlar uchun mahsus bank mahsulotlarini taklif qilish, ular bilan muloqot qilishning alohida modellarini ishlab chiqish va qo'llash.",
+            "Aktivlarni boshqarish samaradorligini va kredit portfeli sifatini oshirish, davlat qimmatli qog'ozlariga investisiya qilish, risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilish"
+        ],
+        "answer": "Har bir segmentdagi mijozlar uchun mahsus bank mahsulotlarini taklif qilish, ular bilan muloqot qilishning alohida modellarini ishlab chiqish va qo'llash."
+    },
+    {
+        "question": "Mijozlarni segmentlash qanday ko'rsatkichlar asosida amalga oshirilishi mumkin?",
+        "information": "",
+        "options": [
+            "Top-menejerlarning oxirgi 12 oydagi o'rtacha daromadi va dividendlari (soliq to'lovlarini hisobga olmaganda)",
+            "Tushumi (aylanmasi), xodimlar soni, kreditlanganligining o'rtacha darajasi, moliya bozoridagi xulq-atvori (iste'mol qilish xususiyatlari) va b.",
+            "Soliq hamda bojxona organlariga to'lanadigan to'lovlar, shu jumladan bojlar hajmining oxirgi 12 oydagi holatining tahlili va b.",
+            "To'g'ri javob yo'q"
+        ],
+        "answer": "Tushumi (aylanmasi), xodimlar soni, kreditlanganligining o'rtacha darajasi, moliya bozoridagi xulq-atvori (iste'mol qilish xususiyatlari) va b."
+    },
+    {
+        "question": "Faol bo'lmagan mijozlarni qanday faollashtirsa bo'ladi?",
+        "information": "",
+        "options": [
+            "Maxsus imtiyozli past stavkada kreditlar taklif etish",
+            "Maxsus takliflar taqdim etish, aksiyalar tashkil etish, PUSH-xabarlar yuborish, olgan kreditlarini hisobdan chiqarish va ehtiyojlariga mos mahsulotlar taklif etish",
+            "Maxsus takliflar taqdim etish, aksiyalar tashkil etish, garovsiz kreditlar, qo'ng'iroq orqali fid-bek olish va ehtiyojlariga mos mahsulotlar taklif etish",
+            "Maxsus takliflar taqdim etish, aksiyalar tashkil etish, PUSH-xabarlar yuborish, qo'ng'iroq orqali fid-bek olish va ehtiyojlariga mos mahsulotlar taklif etish"
+        ],
+        "answer": "Maxsus takliflar taqdim etish, aksiyalar tashkil etish, PUSH-xabarlar yuborish, qo'ng'iroq orqali fid-bek olish va ehtiyojlariga mos mahsulotlar taklif etish"
+    },
+    {
+        "question": "Bugungi kunda BRB raqamli xizmatlar ekotizimiga nimalar kiradi?",
+        "information": "",
+        "options": [
+            "Raqamli mahsulotlar, raqamli kanallar, IT-departament, DWH, BI-navigator",
+            "BRB mobil ilovasi, Mening biznesim, Mening buyurtmam, Mening tomorqam, Biznes 24/7 platformasi, veb-sayt",
+            "BХO, BХM, Bosh ofis, Raqamli biznes departamenti",
+            "Bank mahsulotlari va xizmatlari,  tariflari, hisobraqamlari va limitlari, on-layn to'lovlar, nomoliyaviy xizmatlar, moliyaviy hisobotlar"
+        ],
+        "answer": "BRB mobil ilovasi, Mening biznesim, Mening buyurtmam, Mening tomorqam, Biznes 24/7 platformasi, veb-sayt"
+    },
+    {
+        "question": "Bank Strategiyasiga ko'ra Aloqa-markazini transformasiya qilish orqali uning funksiyalarini qanday kengaytirish nazarda tutilgan?",
+        "information": "",
+        "options": [
+            "Maslahat markaziga aylantirish  nazarda tutilgan",
+            "Qaynoq qo'ng'iroqlar markaziga aylantirish nazarda tutilgan",
+            "Hub&Spoke markaziga aylantirish  nazarda tutilgan",
+            "Sotuv kanaliga aylantirish  nazarda tutilgan"
+        ],
+        "answer": "Sotuv kanaliga aylantirish  nazarda tutilgan"
+    },
+    {
+        "question": "Bozorda BRBda kimlar bilan raqobat qiladi?",
+        "information": "",
+        "options": [
+            "Barcha javoblar to'g'ri",
+            "Boshqa tijorat banklari",
+            "Fintex kompaniyalar",
+            "Mikromoliya tashkilotlari"
+        ],
+        "answer": "Barcha javoblar to'g'ri"
+    },
+    {
+        "question": "Bank Strategiyasiga ko'ra chakana biznes mijozlarining sonini oshirishda qaysi kanal muhim hisoblanadi?",
+        "information": "",
+        "options": [
+            "Chakana biznes departamenti, Aloqa markazi, Bank tarmoqlarini rivojlantirish va mahsulotlarini sotish departamenti",
+            "Raqamli kanallar, Mobil ilovalar",
+            "Face-ID, BNPL, Visa So'm, kredit konveyeri",
+            "BХO, BХM, Bosh ofis"
+        ],
+        "answer": "Raqamli kanallar, Mobil ilovalar"
+    },
+    {
+        "question": "Chakana biznes yo'nalishida mijozlarni jalb qilishning eng samarali yo'li qaysi hisoblanadi?",
+        "information": "",
+        "options": [
+            "Mutaxassislar maslahati",
+            "Televidenie va radio",
+            "Qarindosh va yaqinlar, tanish va do'stlarning tavsiyasi",
+            "Tashqi reklama"
+        ],
+        "answer": "Qarindosh va yaqinlar, tanish va do'stlarning tavsiyasi"
+    },
+    {
+        "question": "Kichik biznesga kompleks xizmatlar ko'rsatish bo'yicha tanlovda birinchi bank bo'lish uchun nimalar qilish kerak?",
+        "information": "",
+        "options": [
+            "Mijozga yo'naltirilgan yondashuvni kuchaytirish, xizmat ko'rsatishning samarali servis-modelini yaratish, bank va nobank mahsulotlar (xizmatlar)ning keng ko'lamli eko-tizimini shakllantirish, paketli takliflar va mijozlarning sodiqligini ta'minlash dasturlarini yo'lga qo'yish, NFSni joriy qilish, ekspertiza markazlarini tashkil qilish",
+            "Mijozga yo'naltirilgan yondashuvni kuchaytirish, xizmat ko'rsatishning samarali servis-modelini yaratish, bank va nobank mahsulotlar (xizmatlar)ning keng ko'lamli eko-tizimini shakllantirish, yangi filiallar ochish hisobiga bank tarmog'ini kengaytirish, NFSni joriy qilish, ekspertiza markazlarini tashkil qilish",
+            "Mijozga yo'naltirilgan yondashuvni kuchaytirish, xizmat ko'rsatishning samarali servis-modelini yaratish, bank va nobank mahsulotlar (xizmatlar)ning keng ko'lamli eko-tizimini shakllantirish, paketli takliflar va mijozlarning sodiqligini ta'minlash dasturlarini yo'lga qo'yish, Process Mining'ni joriy etish",
+            "Mijozga yo'naltirilgan yondashuvni kuchaytirish, xizmat ko'rsatishning samarali servis-modelini yaratish, bank va nobank mahsulotlar (xizmatlar)ning keng ko'lamli eko-tizimini shakllantirish, paketli takliflar va mijozlarning sodiqligini ta'minlash dasturlarini yo'lga qo'yish, avtokredit va mikroqarzlar hajmini oshirish, ekspertiza markazlarini tashkil qilish"
+        ],
+        "answer": "Mijozga yo'naltirilgan yondashuvni kuchaytirish, xizmat ko'rsatishning samarali servis-modelini yaratish, bank va nobank mahsulotlar (xizmatlar)ning keng ko'lamli eko-tizimini shakllantirish, paketli takliflar va mijozlarning sodiqligini ta'minlash dasturlarini yo'lga qo'yish, NFSni joriy qilish, ekspertiza markazlarini tashkil qilish"
+    },
+    {
+        "question": "Kuchli korporativ madaniyatni va aniq natijaga intiluvchi jamoani shakllantirish qanday amalga oshiriladi?",
+        "information": "",
+        "options": [
+            "Risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilish, \"O'zgarishlar agentlari\" dasturini amalga oshirish, \"Agile\" jamoalarni yaratish va ularning ko'lamini kengaytirish",
+            "Aktivlarni boshqarish samaradorligini va kredit portfeli sifatini oshirish, davlat qimmatli qog'ozlariga investisiya qilish, risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, NFSni joriy qilish",
+            "Biznes-jarayonlarni raqamlashtirish, jarayonlarni boshqarish va xarajatlar nazoratini optimallashtirish, masofaviy xizmatlar soni va hajmini oshirish, NFSni joriy qilish, tashkiliy-funksional model samaradorligini oshirish",
+            "\"O'zgarishlar agentlari\" dasturini amalga oshirish, \"Agile\" jamoalarni yaratish va ularning ko'lamini kengaytirish, bankda ichki kommunikasiyani kuchaytirish, xodimlarni o'qitish orqali ularning malaka darajasini oshirish, samarali motivasion model yaratish, greyding va KPI tizimini joriy etish"
+        ],
+        "answer": "\"O'zgarishlar agentlari\" dasturini amalga oshirish, \"Agile\" jamoalarni yaratish va ularning ko'lamini kengaytirish, bankda ichki kommunikasiyani kuchaytirish, xodimlarni o'qitish orqali ularning malaka darajasini oshirish, samarali motivasion model yaratish, greyding va KPI tizimini joriy etish"
+    },
+    {
+        "question": "BRBni kichik biznesga kompleks xizmat ko'rsatuvchi \"innovasion bank\"ka aylantirish (transformasiya qilish) nimalarni talab qiladi?",
+        "information": "",
+        "options": [
+            "Risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilish, \"O'zgarishlar agentlari\" dasturini amalga oshirish, \"Agile\" jamoalarni yaratish va ularning ko'lamini kengaytirish",
+            "xorijiy investisiyalarni jalb qilish;\n- davlat dasturlarini amalga oshirish;\n- ijro nazoratini kuchaytirish;\n- intensiv rivojlanishni;\n- T2Mni (Time to market) qisqartirishni;\n- bozorda informasion yetakchilikni va ma'lumotlar omborini takomillashtirishni.",
+            "- texnologik investisiyalarni;\n- korporativ madaniyatdagi tub o'zgarishlarni;\n- strategik tafakkurni;\n- intensiv rivojlanishni;\n- T2Mni (Time to market) qisqartirishni;\n- bozorda informasion yetakchilikni va ma'lumotlar omborini takomillashtirishni.",
+            "Filiallarning asosiy moliyaviy ko'rsatkichlarini monitoring qilish;\nBosh ofis topshiriqlarini o'z muddatida ijrosini nazorat qilish;\nzarur hollarda biznes-rejalariga tuzatishlar kiritish"
+        ],
+        "answer": "- texnologik investisiyalarni;\n- korporativ madaniyatdagi tub o'zgarishlarni;\n- strategik tafakkurni;\n- intensiv rivojlanishni;\n- T2Mni (Time to market) qisqartirishni;\n- bozorda informasion yetakchilikni va ma'lumotlar omborini takomillashtirishni."
+    },
+    {
+        "question": "Bank xizmatlarining tezkorligini ta'minlash vazifasi nimalarni nazarda tutadi?",
+        "information": "",
+        "options": [
+            "hisob-kitob-kassa amaliyotlaridan olinadigan komission daromadlar, 1 ta operasiyadan olinadigan sof daromadni oshirish, to'lovlar, o'tkazmalar va konversiya operasiyalarining o'rtacha hajmini oshirish, \"SPOT\" bitimlaridan olinadigan daromadlar, bank kartalaridan olinadigan daromadlarning keng turlari.",
+            " anderrayting funksiyasini takomillashtirish (aniq mezonlar, analitik modellar);\n- doimiy monitoring va risklarni baholash, mijozning to'lovga qobiliyati yomonlashayotganligini olindan aniqlash tizimini joriy qilish;\n- kredit portfeli barqarorligini baholash maqsadida muntazam stress-testlar o'tkazib borish;\n- nizolarni sudgacha hal qilish bilan shug'ullanuvchi xodimlarning ixtisoslashuvi darajasini oshirish.",
+            "- tranzaksiyalarni va mijozlar so'rovini zudlik bilan yoki real vaqt rejimida qayta ishlash;\n- optimallashgan va avtomatlashtirilgan biznes-jarayonlar;\n- samarali risk-menejment;\n- mukammal moliyaviy texnologiyalar va IT-infrastruktura (ML-scoring, soft-collection, CRM va h. k.);\n- ma'lumotlar ombori va ularni tahlil qiluvchi mukammal vositalar.",
+            "Konsalting, buxgalteriya hisobi, soliq va huquqiy masalalar bo'yicha maslahatlar, biznesni on-layn ro'yxatdan o'tkazish, biznes-maktabi, paketli takliflar, mijozlarni media vositasida qo'llab-quvvatlash, ish yuritishda foydalaniladigan hujjatlar konstruktorlari va shablonlari."
+        ],
+        "answer": "- tranzaksiyalarni va mijozlar so'rovini zudlik bilan yoki real vaqt rejimida qayta ishlash;\n- optimallashgan va avtomatlashtirilgan biznes-jarayonlar;\n- samarali risk-menejment;\n- mukammal moliyaviy texnologiyalar va IT-infrastruktura (ML-scoring, soft-collection, CRM va h. k.);\n- ma'lumotlar ombori va ularni tahlil qiluvchi mukammal vositalar."
+    },
+    {
+        "question": "Mijozga yo'naltirilgan biznes-model nimalarni nazarda tutadi?",
+        "information": "",
+        "options": [
+            "Aktivlarni boshqarish samaradorligini va kredit portfeli sifatini oshirish, davlat qimmatli qog'ozlariga investisiya qilish, risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilish",
+            "Bu modelning asosiy elementi - bu mijoz va uning ehtiyojlaridir. Shuning uchun bank biznes jarayonlarni ushbu ehtiyojlarni tushunishga va qondirishga qaratib ishlab chiqishi lozim: innovasion, ya'ni bozorda yangi bo'lgan mahsulotlar va xizmatlar yaratish, mijozlarning o'zgaruvchan ehtiyojlariga zudlik bilan javob berish va xizmatlarni doimiy moslashtirib borish",
+            "Mijoz bank bilan aloqa qilish davomida qanday qadamlarni o'tashini va buni mijoz qanday qabul qilishini bank his qilishi, tushunishi va tahlil qilishi lozim. Uning har bir bosqichdagi tashvishlarini o'rganib, ularni engillashtirish maqsadida o'zining jarayonlarini optimallashtiradi. Buning uchun har bir bosqich, har bir aloqa qanday ko'rinishda ekanligi batafsil tasvirlanishi kerak bo'ladi.",
+            "Konsalting, buxgalteriya hisobi, soliq va huquqiy masalalar bo'yicha maslahatlar, biznesni on-layn ro'yxatdan o'tkazish, biznes-maktabi, paketli takliflar, mijozlarni media vositasida qo'llab-quvvatlash, ish yuritishda foydalaniladigan hujjatlar konstruktorlari va shablonlari."
+        ],
+        "answer": "Bu modelning asosiy elementi - bu mijoz va uning ehtiyojlaridir. Shuning uchun bank biznes jarayonlarni ushbu ehtiyojlarni tushunishga va qondirishga qaratib ishlab chiqishi lozim: innovasion, ya'ni bozorda yangi bo'lgan mahsulotlar va xizmatlar yaratish, mijozlarning o'zgaruvchan ehtiyojlariga zudlik bilan javob berish va xizmatlarni doimiy moslashtirib borish"
+    },
+    {
+        "question": "\"Mijoz yo'li\"ni yaxshilashga yondashuv qanday bo'lishi kerak?",
+        "information": "",
+        "options": [
+            "Mijoz bank bilan aloqa qilish davomida qanday qadamlarni o'tashini va buni mijoz qanday qabul qilishini bank his qilishi, tushunishi va tahlil qilishi lozim. Uning har bir bosqichdagi tashvishlarini o'rganib, ularni yengillashtirish maqsadida o'zining jarayonlarini optimallashtiradi. Buning uchun har bir bosqich, har bir aloqa qanday ko'rinishda yekanligi batafsil tasvirlanishi kerak bo'ladi.",
+            "Konsalting, buxgalteriya hisobi, soliq va huquqiy masalalar bo'yicha maslahatlar, biznesni on-layn ro'yxatdan o'tkazish, biznes-maktabi, paketli takliflar, mijozlarni media vositasida qo'llab-quvvatlash, ish yuritishda foydalaniladigan hujjatlar konstruktorlari va shablonlari.",
+            "Mijozga yo'naltirilgan yondashuvni kuchaytirish, xizmat ko'rsatishning samarali servis-modelini yaratish, bank va nobank mahsulotlar (xizmatlar)ning keng ko'lamli eko-tizimini shakllantirish, paketli takliflar va mijozlarning sodiqligini ta'minlash dasturlarini yo'lga qo'yish, Process Mining'ni joriy etish",
+            "Mijozlarimizning asosiy segmentlari va subsegmentlarini, ularga taqdim etiladigan asosiy moliyaviy va nobank mahsulotlarni hamda mijozlar bilan aloqa kanallari, sotuv va xizmat ko'rsatish kanallarini aniqlab olish, ehtiyojlarni o'rganish, yangi innovasion mahsulotlar ishlab chiqish tizimini takomillashtirish, sotuv jarayonlarini optimallashtirish."
+        ],
+        "answer": "Mijoz bank bilan aloqa qilish davomida qanday qadamlarni o'tashini va buni mijoz qanday qabul qilishini bank his qilishi, tushunishi va tahlil qilishi lozim. Uning har bir bosqichdagi tashvishlarini o'rganib, ularni yengillashtirish maqsadida o'zining jarayonlarini optimallashtiradi. Buning uchun har bir bosqich, har bir aloqa qanday ko'rinishda yekanligi batafsil tasvirlanishi kerak bo'ladi."
+    },
+    {
+        "question": "Bank biznes-modelining 3 ta asosiy elementi: mijoz, mahsulot, kanallar. Shundan kelib chiqib, biznes-modelimizni qanday tavsiflab bera olasiz?",
+        "information": "",
+        "options": [
+            "Mijozlarimizning asosiy segmentlari va subsegmentlarini, ularga taqdim etiladigan asosiy moliyaviy va nobank mahsulotlarni hamda mijozlar bilan aloqa kanallari, sotuv va xizmat ko'rsatish kanallarini aniqlab olish, ehtiyojlarni o'rganish, yangi innovasion mahsulotlar ishlab chiqish tizimini takomillashtirish, sotuv jarayonlarini optimallashtirish.",
+            "Aktivlarni boshqarish samaradorligini va kredit portfeli sifatini oshirish, davlat qimmatli qog'ozlariga investisiya qilish, risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilish",
+            "Mijozga yo'naltirilgan yondashuvni kuchaytirish, xizmat ko'rsatishning samarali servis-modelini yaratish, bank va nobank mahsulotlar (xizmatlar)ning keng ko'lamli eko-tizimini shakllantirish, paketli takliflar va mijozlarning sodiqligini ta'minlash dasturlarini yo'lga qo'yish, Process Mining'ni joriy etish",
+            "Mijoz bank bilan aloqa qilish davomida qanday qadamlarni o'tashini va buni mijoz qanday qabul qilishini bank his qilishi, tushunishi va tahlil qilishi lozim. Uning har bir bosqichdagi tashvishlarini o'rganib, ularni yengillashtirish maqsadida o'zining jarayonlarini optimallashtiradi. Buning uchun har bir bosqich, har bir aloqa qanday ko'rinishda ekanligi batafsil tasvirlanishi kerak bo'ladi."
+        ],
+        "answer": "Mijozlarimizning asosiy segmentlari va subsegmentlarini, ularga taqdim etiladigan asosiy moliyaviy va nobank mahsulotlarni hamda mijozlar bilan aloqa kanallari, sotuv va xizmat ko'rsatish kanallarini aniqlab olish, ehtiyojlarni o'rganish, yangi innovasion mahsulotlar ishlab chiqish tizimini takomillashtirish, sotuv jarayonlarini optimallashtirish."
+    },
+    {
+        "question": "Faol mijozlar soni va ularga taqdim etilayotgan mahsulotlar sotuvini oshirishda chakana biznes hamda yuridik shaxslarga xizmat ko'rsatuvchi biznes-tuzilmalarning hamkorligi qanday bo'lishi kerak?",
+        "information": "",
+        "options": [
+            "Mahsulotlarni, mijozlarni (raqamli onbording), aloqa va sotuv kanallarini, ma'lumotlarni (hisobotlarni), bek-ofisni raqamlashtirish.\nBank mahsulotlari va xizmatlarini xarid qilish, o'zining tariflarini belgilash va o'zgartirish, hisobraqamlarini va limitlarini boshqarish, on-layn to'lovlarni amalga oshirish, nomoliyaviy xizmatlarga ulanish, moliyaviy holatini tahlil qilish va hisobotlar shakllantirish.",
+            "Mijozlarni o'stirishda birgalikda mijozlar ehtiyojini o'rganish, mahsulotlar ishlab chiqish va mijozlar xulq-atvorini tahlil qilgan holda ularning faolligini oshirish bo'yicha birgalikdagi tadbirlarni amalga oshirish. Chakana mijozlarni mikrobiznes sohasiga o'tkazish, undan kichik biznes, keyin o'rta biznes va korporativ biznes sohasiga o'tkazish bo'yicha choralar ko'rish.",
+            "Risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilish, \"O'zgarishlar agentlari\" dasturini amalga oshirish, \"Agile\" jamoalarni yaratish va ularning ko'lamini kengaytirish",
+            "hisob-kitob-kassa amaliyotlaridan olinadigan komission daromadlar, 1 ta operasiyadan olinadigan sof daromadni oshirish, to'lovlar, o'tkazmalar va konversiya operasiyalarining o'rtacha hajmini oshirish, \"SPOT\" bitimlaridan olinadigan daromadlar, bank kartalaridan olinadigan daromadlarning turlarini kengaytirish."
+        ],
+        "answer": "Mijozlarni o'stirishda birgalikda mijozlar ehtiyojini o'rganish, mahsulotlar ishlab chiqish va mijozlar xulq-atvorini tahlil qilgan holda ularning faolligini oshirish bo'yicha birgalikdagi tadbirlarni amalga oshirish. Chakana mijozlarni mikrobiznes sohasiga o'tkazish, undan kichik biznes, keyin o'rta biznes va korporativ biznes sohasiga o'tkazish bo'yicha choralar ko'rish."
+    },
+    {
+        "question": "Raqamlashtirish nima beradi?",
+        "information": "",
+        "options": [
+            "Har bir segmentdagi mijozlar uchun mahsus bank mahsulotlarini taklif qilish, ular bilan muloqot qilishning alohida modellari ishlab chiqiladi",
+            "Хizmatlar tezligi oshadi, mijozlar ishonchi, sodiqligi va tajribasi ortadi, turli kanallar orqali xizmat ko'rsatish uzluksizligi ta'minlanadi, CSI (Customer Satisfaction Index) va CLV (customer lifetime value) kabi ko'rsatkichlar ortadi, sotuv hajmlari oshadi.",
+            "Aktivlarni boshqarish samaradorligini va kredit portfeli sifatini oshirish, davlat qimmatli qog'ozlariga investisiya qilish, risk-madaniyatni takomillashtirish, resurs bazasini diversifikasiya qilish, moliyaviy barqarorlikni ta'minlash orqali yuqori kredit reytinglarini olish, ESG tamoyillarini joriy qilinadi",
+            "Bank mahsulotlari va xizmatlarini xarid qilish, o'zining tariflarini belgilash va o'zgartirish, hisobraqamlarini va limitlarini boshqarish, on-layn to'lovlarni amalga oshirish, nomoliyaviy xizmatlarga ulanish, moliyaviy holatini tahlil qilish va hisobotlar shakllantirladi"
+        ],
+        "answer": "Хizmatlar tezligi oshadi, mijozlar ishonchi, sodiqligi va tajribasi ortadi, turli kanallar orqali xizmat ko'rsatish uzluksizligi ta'minlanadi, CSI (Customer Satisfaction Index) va CLV (customer lifetime value) kabi ko'rsatkichlar ortadi, sotuv hajmlari oshadi."
+    }
+]
